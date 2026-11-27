@@ -1,0 +1,9 @@
+bin/
+obj/
+Debug/
+Release/
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
